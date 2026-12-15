@@ -1,0 +1,85 @@
+{
+  "generated_at_utc": "2026-12-11T17:10:16.176342+00:00",
+  "files": {
+    "DATA_MANIFEST.json": {
+      "bytes": 4300,
+      "sha256": "b3619b1f0bf1f9f7193ebe08dfb2099128931d7a1257ff7238ee35a35558e059"
+    },
+    "SHA256SUMS.txt": {
+      "bytes": 1058,
+      "sha256": "15e2c16a8498fee3b31bcc4dc20caa61a281d96d6e7a82b354af24261564a068"
+    },
+    "full_faers/dato_dxd_all.json.gz": {
+      "bytes": 59389,
+      "sha256": "b3b2f4db6c2321cfbe61b3f968a6d995a5dac028c486fae4182d5da6acceb59f"
+    },
+    "full_faers/eribulin_breast.json.gz": {
+      "bytes": 785361,
+      "sha256": "7704b4c626d38553830b460b036717fbd60c44067652d91b174056f8cf242e2f"
+    },
+    "full_faers/sg_breast.json.gz": {
+      "bytes": 417099,
+      "sha256": "add6daf7f7ee7ae4e31794b22b35041adfc46b7304e071a177334d97909ad53a"
+    },
+    "full_faers/t_dm1_breast.json.gz": {
+      "bytes": 2256748,
+      "sha256": "641c5d7d1e26912cd672d1cf3cb7c7f1b640a5a6b58ceddf7b39ea635a267bc6"
+    },
+    "full_faers/t_dxd_breast.json.gz": {
+      "bytes": 1211077,
+      "sha256": "a1b23c1029990c27b5a8cecb5718f6e249ea2cf60995a5b649108327b81386d1"
+    },
+    "full_faers/trastuzumab_taxane_breast_contemporary.json.gz": {
+      "bytes": 3520954,
+      "sha256": "2781f6779059fbe733f4959bf6577c0c287fa360d65ae8ef1f8dc4e8dfbe50dd"
+    },
+    "primary/openfda_adc_2x2_aggregations.json": {
+      "bytes": 36303,
+      "sha256": "259a3d3c9d797c06a12a65b9fc22841ddd37d17b20c3d9fd1d4a644566e7e9d8"
+    },
+    "primary/openfda_dato_dxd_cases.json.gz": {
+      "bytes": 34072,
+      "sha256": "5662a0dd8b33389aeadbe839e3ae8641427646669c9aef1c6d7402d696fbb35e"
+    },
+    "primary/openfda_sg_cases.json.gz": {
+      "bytes": 60676,
+      "sha256": "f5447503a9c8b553563467218f45a1f440ed9dc19faa004eba5ab25e4ae9bff0"
+    },
+    "primary/openfda_t_dm1_cases.json.gz": {
+      "bytes": 76278,
+      "sha256": "12ff7e908d484c0b78c808b4f05ab90ad87d5905ecb219e9f22407a22820438b"
+    },
+    "primary/openfda_t_dxd_cases.json.gz": {
+      "bytes": 60893,
+      "sha256": "5c5232a452ae073022580b8778a232ee02c892f04f8cc24b52cacf5655ff5d3b"
+    },
+    "validation/MANUAL_DOWNLOAD_NOTES.md": {
+      "bytes": 1177,
+      "sha256": "6acfbd4666c187dd2238c10d5a944d058fd3eb2c7c9da304c7e3ebb51fe274b5"
+    },
+    "validation/ctgov_breast_adc_trials.csv": {
+      "bytes": 69055,
+      "sha256": "12b8172a626e7d101456b193a4a09ddec4bcb99870fc9c63406de4258aa4919a"
+    },
+    "validation/ctgov_breast_adc_trials.json.gz": {
+      "bytes": 85636,
+      "sha256": "16e785d958f5bb9bbe10e6733d438cb2e598209363fec9fd37b92c611611f897"
+    },
+    "validation/ctgov_pivotal_breast_adc_rcts.json": {
+      "bytes": 1196974,
+      "sha256": "81750caa196184ab669335ccb0980829ccaed63c0f7d157051b4f0fb9cfd5c76"
+    },
+    "validation/drugsfda_modern_breast_approvals.json": {
+      "bytes": 54190,
+      "sha256": "12c4f792c688ded2b547e8541f1afa1e1d845cc00e82fdfeb92bbac259ce8397"
+    },
+    "validation/external_pv_portals_verified.json": {
+      "bytes": 694,
+      "sha256": "61659165548606aaa22522fbe123be5d93324b11f454e5c321d8d1dff52fd961"
+    },
+    "validation/fda_uspi_breast_adc_labels.json": {
+      "bytes": 288103,
+      "sha256": "6734a3ac8a0dff674c8f0a0231b5c3c756d7158288e0dc9b13681c262012a1d0"
+    }
+  }
+}
